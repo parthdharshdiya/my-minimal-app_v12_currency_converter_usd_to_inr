@@ -1,0 +1,4335 @@
+{
+    "report_version": "1.0",
+    "project_name": "converted-react-app",
+    "source_framework": "Angular",
+    "target_framework": "React",
+    "generated_at": "2026-12-23T08:57:51.636463+00:00",
+    "summary": {
+        "project_name": "converted-react-app",
+        "source_framework": "Angular",
+        "target_framework": "React",
+        "conversion_status": "partial",
+        "files": {
+            "total": 31,
+            "converted": 18,
+            "skipped": 13,
+            "failed": 0
+        },
+        "issues": {
+            "warnings": 0,
+            "errors": 0,
+            "unsupported_features": 9
+        },
+        "conversion_percentage": 58.06,
+        "metadata": {}
+    },
+    "statistics": {
+        "files": {
+            "total": 31,
+            "converted": 18,
+            "skipped": 13,
+            "failed": 0
+        },
+        "components": {
+            "total": 0,
+            "converted": 0,
+            "failed": 0
+        },
+        "services": {
+            "total": 0,
+            "converted": 0,
+            "failed": 0
+        },
+        "routes": {
+            "total": 0,
+            "converted": 0,
+            "failed": 0
+        },
+        "modules": {
+            "total": 0,
+            "converted": 0,
+            "failed": 0
+        },
+        "transformations": {
+            "total": 0,
+            "successful": 0,
+            "failed": 0
+        },
+        "conversion_percentage": 58.06,
+        "transformation_success_percentage": 0.0,
+        "processing_time_seconds": 0.0,
+        "warnings_count": 0,
+        "errors_count": 0,
+        "custom_statistics": {}
+    },
+    "feature_coverage": {
+        "total_features": 9,
+        "fully_supported": 9,
+        "partially_supported": 0,
+        "unsupported_or_review_required": 0,
+        "coverage_percentage": 100.0,
+        "partial_percentage": 0.0,
+        "unsupported_percentage": 0.0,
+        "status_counts": {
+            "unknown": 0,
+            "supported": 0,
+            "converted": 9,
+            "unsupported": 0,
+            "manual_review": 0,
+            "partially_supported": 0,
+            "partial": 0
+        },
+        "features": [
+            {
+                "feature_name": "Addition",
+                "status": "converted",
+                "source_file": null,
+                "target_file": null,
+                "description": "",
+                "metadata": {}
+            },
+            {
+                "feature_name": "App",
+                "status": "converted",
+                "source_file": null,
+                "target_file": null,
+                "description": "",
+                "metadata": {}
+            },
+            {
+                "feature_name": "Counter",
+                "status": "converted",
+                "source_file": null,
+                "target_file": null,
+                "description": "",
+                "metadata": {}
+            },
+            {
+                "feature_name": "History",
+                "status": "converted",
+                "source_file": null,
+                "target_file": null,
+                "description": "",
+                "metadata": {}
+            },
+            {
+                "feature_name": "CalculatorPage",
+                "status": "converted",
+                "source_file": null,
+                "target_file": null,
+                "description": "",
+                "metadata": {}
+            },
+            {
+                "feature_name": "CurrencyPage",
+                "status": "converted",
+                "source_file": null,
+                "target_file": null,
+                "description": "",
+                "metadata": {}
+            },
+            {
+                "feature_name": "HistoryPage",
+                "status": "converted",
+                "source_file": null,
+                "target_file": null,
+                "description": "",
+                "metadata": {}
+            },
+            {
+                "feature_name": "Squarer",
+                "status": "converted",
+                "source_file": null,
+                "target_file": null,
+                "description": "",
+                "metadata": {}
+            },
+            {
+                "feature_name": "Stats",
+                "status": "converted",
+                "source_file": null,
+                "target_file": null,
+                "description": "",
+                "metadata": {}
+            }
+        ]
+    },
+    "unsupported_features": {
+        "total_unsupported_features": 0,
+        "severity_counts": {
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0,
+            "unknown": 0
+        },
+        "features": [],
+        "requires_manual_review": false
+    },
+    "warning_report": {
+        "total_warnings": 0,
+        "severity_counts": {
+            "info": 0,
+            "unknown": 0,
+            "critical": 0,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+        },
+        "category_counts": {},
+        "warnings": []
+    },
+    "error_report": {
+        "total_errors": 0,
+        "category_counts": {},
+        "stage_counts": {},
+        "errors": [],
+        "conversion_has_errors": false
+    },
+    "metadata": {
+        "modules_20_trace": {
+            "01": {
+                "folder": "01_source_project",
+                "class": "SourceManager",
+                "py_files": 11,
+                "loaded": true,
+                "called": true,
+                "method": "load_project",
+                "status": "executed",
+                "note": ""
+            },
+            "02": {
+                "folder": "02_ast_parsing",
+                "class": "ASTParserManager",
+                "py_files": 13,
+                "loaded": true,
+                "called": true,
+                "method": "parse_project",
+                "status": "executed",
+                "note": ""
+            },
+            "03": {
+                "folder": "03_ast_normalization",
+                "class": "ASTNormalizationManager",
+                "py_files": 10,
+                "loaded": true,
+                "called": true,
+                "method": "normalize_file",
+                "status": "executed",
+                "note": "normalized 31 files"
+            },
+            "04": {
+                "folder": "04_semantic_analysis_package/04_semantic_analysis",
+                "class": "SemanticAnalysisManager",
+                "py_files": 18,
+                "loaded": true,
+                "called": true,
+                "method": "analyze_project",
+                "status": "executed",
+                "note": ""
+            },
+            "05": {
+                "folder": "05_relationship_graph_package (1)/05_relationship_graph",
+                "class": "RelationshipGraphManager",
+                "py_files": 14,
+                "loaded": true,
+                "called": true,
+                "method": "build_project_graph",
+                "status": "executed",
+                "note": ""
+            },
+            "06": {
+                "folder": "06_intermediate_representation",
+                "class": "IRManager",
+                "py_files": 31,
+                "loaded": true,
+                "called": true,
+                "method": "generate",
+                "status": "executed",
+                "note": ""
+            },
+            "07": {
+                "folder": "07_conversion_planning",
+                "class": "ConversionPlanner",
+                "py_files": 11,
+                "loaded": true,
+                "called": true,
+                "method": "plan_from_dict",
+                "status": "executed",
+                "note": ""
+            },
+            "08": {
+                "folder": "08_ast_transformation",
+                "class": "TransformationManager",
+                "py_files": 70,
+                "loaded": true,
+                "called": true,
+                "method": "execute_pipeline",
+                "status": "executed",
+                "note": "transformed 9 components; template_transformers=36/40",
+                "template_transformers_trace": {
+                    "angular_template_semantic_analyzer.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "bindings/___init___.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "bindings/binding_expression_generator.py": {
+                        "called": true,
+                        "class": "BindingExpressionGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "bindings/event_binding_analyzer.py": {
+                        "called": true,
+                        "class": "EventBindingAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "bindings/interpolation_analyzer.py": {
+                        "called": true,
+                        "class": "InterpolationAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "bindings/property_binding_analyzer.py": {
+                        "called": true,
+                        "class": "PropertyBindingAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "bindings/template_reference_analyzer.py": {
+                        "called": true,
+                        "class": "TemplateReferenceAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "bindings/two_way_binding_analyzer.py": {
+                        "called": true,
+                        "class": "TwoWayBindingAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "expressions/expression_operator_mapper.py": {
+                        "called": true,
+                        "class": "ExpressionOperatorMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "expressions/expression_precedence_analyzer.py": {
+                        "called": true,
+                        "class": "ExpressionPrecedenceAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "expressions/expression_validation.py": {
+                        "called": true,
+                        "class": "ExpressionValidation",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "expressions/nullish_expression_analyzer.py": {
+                        "called": true,
+                        "class": "NullishExpressionAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "expressions/optional_chaining_mapper.py": {
+                        "called": true,
+                        "class": "OptionalChainingMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "expressions/safe_navigation_analyzer.py": {
+                        "called": true,
+                        "class": "SafeNavigationAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "expressions/template_expression_analyzer.py": {
+                        "called": true,
+                        "class": "TemplateExpressionAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "pipes/builtin_pipe_registry.py": {
+                        "called": true,
+                        "class": "BuiltinPipeRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/custom_pipe_analyzer.py": {
+                        "called": true,
+                        "class": "CustomPipeAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/pipe_argument_analyzer.py": {
+                        "called": true,
+                        "class": "PipeArgumentAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/pipe_chain_analyzer.py": {
+                        "called": true,
+                        "class": "PipeChainAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/pipe_conversion_manager.py": {
+                        "called": true,
+                        "class": "PipeConversionManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/pipe_expression_generator.py": {
+                        "called": true,
+                        "class": "PipeExpressionGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/pipe_expression_parser.py": {
+                        "called": true,
+                        "class": "ParsedPipeExpression",
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "pipes/pipe_fallback_handler.py": {
+                        "called": true,
+                        "class": "PipeFallbackHandler",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/pipe_semantic_mapper.py": {
+                        "called": true,
+                        "class": "PipeSemanticMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/transformers/currency_pipe_transformer.py": {
+                        "called": true,
+                        "class": "CurrencyPipeTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/transformers/date_pipe_transformer.py": {
+                        "called": true,
+                        "class": "DatePipeTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/transformers/decimal_pipe_transformer.py": {
+                        "called": true,
+                        "class": "DecimalPipeTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/transformers/i18n_plural_pipe_transformer.py": {
+                        "called": true,
+                        "class": "I18nPluralPipeTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/transformers/json_pipe_transformer.py": {
+                        "called": true,
+                        "class": "JsonPipeTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/transformers/keyvalue_pipe_transformer.py": {
+                        "called": true,
+                        "class": "KeyValuePipeTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/transformers/lowercase_pipe_transformer.py": {
+                        "called": true,
+                        "class": "LowercasePipeTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/transformers/number_pipe_transformer.py": {
+                        "called": true,
+                        "class": "NumberPipeTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/transformers/percent_pipe_transformer.py": {
+                        "called": true,
+                        "class": "PercentPipeTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/transformers/slice_pipe_transformer.py": {
+                        "called": true,
+                        "class": "SlicePipeTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/transformers/titlecase_pipe_transformer.py": {
+                        "called": true,
+                        "class": "TitlecasePipeTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "pipes/transformers/uppercase_pipe_transformer.py": {
+                        "called": true,
+                        "class": "UppercasePipeTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "template_expression_generator.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "template_expression_normalizer.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "template_semantic_conversion_manager.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    }
+                }
+            },
+            "09": {
+                "folder": "09_react_ast",
+                "class": "ReactASTManager",
+                "py_files": 13,
+                "loaded": true,
+                "called": true,
+                "method": "build",
+                "status": "executed",
+                "note": ""
+            },
+            "10": {
+                "folder": "10_code_generation",
+                "class": "CodeGenerationManager",
+                "py_files": 14,
+                "loaded": true,
+                "called": true,
+                "method": "generate",
+                "status": "executed",
+                "note": ""
+            },
+            "11": {
+                "folder": "11_react_runtime_mapping",
+                "class": "RuntimeMappingManager",
+                "py_files": 14,
+                "loaded": true,
+                "called": true,
+                "method": "transform_feature",
+                "status": "executed",
+                "note": "available mappers: ['services', 'dependencies', 'lifecycle', 'observables', 'signals', 'directives']"
+            },
+            "12": {
+                "folder": "12_dependency_management",
+                "class": "DependencyManager",
+                "py_files": 10,
+                "loaded": true,
+                "called": true,
+                "method": "transform",
+                "status": "executed",
+                "note": ""
+            },
+            "13": {
+                "folder": "13_style_asset_conversion",
+                "class": "StyleConversionManager",
+                "py_files": 13,
+                "loaded": true,
+                "called": false,
+                "method": null,
+                "status": "loaded",
+                "note": ""
+            },
+            "14": {
+                "folder": "14_validation",
+                "class": "ValidationManager",
+                "py_files": 19,
+                "loaded": true,
+                "called": true,
+                "method": "validate",
+                "status": "executed",
+                "note": ""
+            },
+            "15": {
+                "folder": "15_testing",
+                "class": "TestingManager",
+                "py_files": 11,
+                "loaded": true,
+                "called": true,
+                "method": "generate_tests",
+                "status": "executed",
+                "note": ""
+            },
+            "16": {
+                "folder": "16_recovery",
+                "class": "RecoveryManager",
+                "py_files": 10,
+                "loaded": true,
+                "called": true,
+                "method": "get_recovery_status",
+                "status": "executed",
+                "note": ""
+            },
+            "17": {
+                "folder": "17_output",
+                "class": "OutputProjectManager",
+                "py_files": 8,
+                "loaded": true,
+                "called": true,
+                "method": "create_output",
+                "status": "executed",
+                "note": "wrote 23 files"
+            },
+            "18": {
+                "folder": "18_reporting",
+                "class": "ConversionReportGenerator",
+                "py_files": 9,
+                "loaded": true,
+                "called": true,
+                "method": "generate_report",
+                "status": "loaded",
+                "note": ""
+            },
+            "19": {
+                "folder": "19_node_ast_worker",
+                "class": "NodeASTWorker (Node.js/TS)",
+                "py_files": 0,
+                "loaded": true,
+                "called": true,
+                "method": "registered_worker_dir",
+                "status": "executed",
+                "note": "built=False, src=True, node_modules=True"
+            },
+            "20": {
+                "folder": "20_migration_compatibility",
+                "class": "MigrationCompatibilityManager",
+                "py_files": 11,
+                "loaded": true,
+                "called": true,
+                "method": "analyze",
+                "status": "executed",
+                "note": ""
+            },
+            "21": {
+                "folder": "21_react_project_scaffolding",
+                "class": "ReactProjectScaffoldingManager",
+                "py_files": 35,
+                "loaded": true,
+                "called": true,
+                "method": "create_project",
+                "status": "executed",
+                "note": "mode=vite_cli, project=my-minimal-app; submodules=35/39 called (4 empty)",
+                "files_total": 39,
+                "files_called": 35,
+                "files_empty": 4,
+                "submodules_trace": {
+                    "__init__.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "generation/__init__.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "generation/react_file_generation_scheduler.py": {
+                        "called": true,
+                        "class": "ReactFileGenerationScheduler",
+                        "method": "generate_schedule",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "generation/react_file_writer.py": {
+                        "called": true,
+                        "class": "ReactFileWriter",
+                        "method": "file_exists",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "generation/react_target_directory_allocator.py": {
+                        "called": true,
+                        "class": "ReactTargetDirectoryAllocator",
+                        "method": "create_all",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "generation/react_target_file_allocator.py": {
+                        "called": true,
+                        "class": "ReactTargetFileAllocator",
+                        "method": "allocate_many",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "integration/__init__.py": {
+                        "called": true,
+                        "class": "package",
+                        "method": "import_module",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "integration/react_app_integrator.py": {
+                        "called": true,
+                        "class": "ReactEntryPointIntegrator",
+                        "method": "validate_entry_point",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "integration/react_dependency_integrator.py": {
+                        "called": true,
+                        "class": "ReactDependencyIntegrator",
+                        "method": "validate_dependencies",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "integration/react_entry_point_integrator.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "integration/react_import_integrator.py": {
+                        "called": true,
+                        "class": "ReactImportIntegrator",
+                        "method": "validate_imports",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "integration/react_provider_integrator.py": {
+                        "called": true,
+                        "class": "ReactProviderIntegrator",
+                        "method": "validate_providers",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "integration/react_route_integrator.py": {
+                        "called": true,
+                        "class": "ReactRouteIntegrator",
+                        "method": "validate_routes",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "mapping/__init__.py": {
+                        "called": true,
+                        "class": "package",
+                        "method": "import_module",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "mapping/angular_react_file_mapper.py": {
+                        "called": true,
+                        "class": "AngularReactFileMapper",
+                        "method": "map_files",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "mapping/angular_react_folder_mapper.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "mapping/component_file_mapper.py": {
+                        "called": true,
+                        "class": "ComponentFileMapper",
+                        "method": "map_file",
+                        "status": "executed_with_note",
+                        "note": "ValueError: Unsupported Angular component file: D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\source\\angluar\\my-minimal-app\\src\\app\\app.ts"
+                    },
+                    "mapping/configuration_file_mapper.py": {
+                        "called": true,
+                        "class": "ConfigurationFileMapper",
+                        "method": "get_supported_mappings",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "mapping/routing_file_mapper.py": {
+                        "called": true,
+                        "class": "RoutingFileMapper",
+                        "method": "map_file",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "mapping/service_file_mapper.py": {
+                        "called": true,
+                        "class": "ServiceFileMapper",
+                        "method": "map_file",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "react_project_config_manager.py": {
+                        "called": true,
+                        "class": "ReactProjectConfigManager",
+                        "status": "executed",
+                        "note": "via create_project"
+                    },
+                    "react_project_directory_creator.py": {
+                        "called": true,
+                        "class": "ReactProjectDirectoryCreator",
+                        "status": "executed",
+                        "note": "via create_project"
+                    },
+                    "react_project_file_creator.py": {
+                        "called": true,
+                        "class": "ReactProjectFileCreator",
+                        "status": "executed",
+                        "note": "via create_project"
+                    },
+                    "react_project_initializer.py": {
+                        "called": true,
+                        "class": "ReactProjectInitializer",
+                        "status": "executed",
+                        "note": "via create_project"
+                    },
+                    "react_project_preservation_manager.py": {
+                        "called": true,
+                        "class": "ReactProjectPreservationManager",
+                        "status": "executed",
+                        "note": "via create_project"
+                    },
+                    "react_project_scaffolding_manager.py": {
+                        "called": true,
+                        "class": "ReactProjectScaffoldingManager",
+                        "status": "executed",
+                        "note": "via create_project"
+                    },
+                    "react_project_structure_builder.py": {
+                        "called": true,
+                        "class": "ReactProjectStructureBuilder",
+                        "status": "executed",
+                        "note": "via create_project"
+                    },
+                    "results/__init__.py": {
+                        "called": true,
+                        "class": "package",
+                        "method": "import_module",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "results/react_file_mapping_result.py": {
+                        "called": true,
+                        "class": "ReactFileMappingResult",
+                        "method": "start+complete",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "results/react_scaffolding_result.py": {
+                        "called": true,
+                        "class": "ReactScaffoldingResult",
+                        "method": "start+complete",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "results/react_structure_result.py": {
+                        "called": true,
+                        "class": "ReactStructureResult",
+                        "method": "start+complete",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "structure/__init__.py": {
+                        "called": true,
+                        "class": "package",
+                        "method": "import_module",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "structure/react_directory_registry.py": {
+                        "called": true,
+                        "class": "ReactDirectoryRegistry",
+                        "method": "register_defaults+create_all",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "structure/react_file_path_mapper.py": {
+                        "called": true,
+                        "class": "ReactFilePathMapper",
+                        "method": "map_multiple",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "structure/react_file_registry.py": {
+                        "called": true,
+                        "class": "ReactFileRegistry",
+                        "method": "register+mark_completed",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "structure/react_folder_mapper.py": {
+                        "called": true,
+                        "class": "ReactFolderMapper",
+                        "method": "map_folders",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "structure/react_structure_validator.py": {
+                        "called": true,
+                        "class": "ReactStructureValidator",
+                        "method": "validate_all",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "vite_project_creator.py": {
+                        "called": true,
+                        "class": "ViteProjectCreator",
+                        "method": "is_created",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "vite_template_manager.py": {
+                        "called": true,
+                        "class": "ViteTemplateManager",
+                        "status": "executed",
+                        "note": "via create_project"
+                    }
+                }
+            },
+            "22": {
+                "folder": "22_application_integration",
+                "class": "ApplicationIntegrationManager",
+                "py_files": 51,
+                "loaded": true,
+                "called": true,
+                "method": "integrate",
+                "status": "executed",
+                "note": "components=9, providers=2, files=51/51",
+                "files_total": 51,
+                "files_called": 51,
+                "submodules_trace": {
+                    "__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "application_composition/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "application_composition/application_composition_result.py": {
+                        "called": true,
+                        "class": "ApplicationCompositionResult",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "application_composition/application_tree_builder.py": {
+                        "called": true,
+                        "class": "ApplicationTreeBuilder",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "application_composition/application_tree_validator.py": {
+                        "called": true,
+                        "class": "ApplicationTreeValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "application_composition/component_composition_analyzer.py": {
+                        "called": true,
+                        "class": "ComponentCompositionAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "application_composition/layout_composition_analyzer.py": {
+                        "called": true,
+                        "class": "LayoutCompositionAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "application_composition/page_composition_analyzer.py": {
+                        "called": true,
+                        "class": "PageCompositionAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "application_composition/route_component_composer.py": {
+                        "called": true,
+                        "class": "RouteComponentComposer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "application_composition/shared_component_composer.py": {
+                        "called": true,
+                        "class": "SharedComponentComposer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "application_composition_manager.py": {
+                        "called": true,
+                        "class": "ApplicationCompositionManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "application_context_builder.py": {
+                        "called": true,
+                        "class": "ApplicationContextBuilder",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "application_dependency_resolver.py": {
+                        "called": true,
+                        "class": "ApplicationDependencyResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "application_integration_manager.py": {
+                        "called": true,
+                        "class": "ApplicationIntegrationManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "application_integration_orchestrator.py": {
+                        "called": true,
+                        "class": "ApplicationIntegrationOrchestrator",
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "application_integration_registry.py": {
+                        "called": true,
+                        "class": "ApplicationIntegrationRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "application_integration_result.py": {
+                        "called": true,
+                        "class": "ApplicationIntegrationResult",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "application_integration_validator.py": {
+                        "called": true,
+                        "class": "ApplicationIntegrationValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "application_lifecycle_manager.py": {
+                        "called": true,
+                        "class": "ApplicationLifecycleManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "application_registration_manager.py": {
+                        "called": true,
+                        "class": "ApplicationRegistrationManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "entry_point/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "entry_point/angular_bootstrap_analyzer.py": {
+                        "called": true,
+                        "class": "AngularBootstrapAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "entry_point/entry_point_dependency_resolver.py": {
+                        "called": true,
+                        "class": "EntryPointDependencyResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "entry_point/entry_point_manager.py": {
+                        "called": true,
+                        "class": "EntryPointManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "entry_point/entry_point_mapper.py": {
+                        "called": true,
+                        "class": "EntryPointMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "entry_point/entry_point_result.py": {
+                        "called": true,
+                        "class": "AngularBootstrapInfo",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "entry_point/entry_point_validator.py": {
+                        "called": true,
+                        "class": "EntryPointValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "entry_point/global_import_integrator.py": {
+                        "called": true,
+                        "class": "GlobalImportIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "entry_point/global_style_integrator.py": {
+                        "called": true,
+                        "class": "GlobalStyleIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "entry_point/provider_registration_integrator.py": {
+                        "called": true,
+                        "class": "ProviderRegistrationIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "entry_point/react_entry_point_analyzer.py": {
+                        "called": true,
+                        "class": "ReactEntryPointAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "entry_point/react_root_generator.py": {
+                        "called": true,
+                        "class": "ReactRootGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "entry_point/root_component_integrator.py": {
+                        "called": true,
+                        "class": "RootComponentIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "providers/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "providers/api_provider_integrator.py": {
+                        "called": true,
+                        "class": "ApiProviderIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "providers/context_provider_integrator.py": {
+                        "called": true,
+                        "class": "ContextProviderIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "providers/nested_provider_analyzer.py": {
+                        "called": true,
+                        "class": "NestedProviderAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "providers/provider_analyzer.py": {
+                        "called": true,
+                        "class": "ProviderAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "providers/provider_dependency_resolver.py": {
+                        "called": true,
+                        "class": "ProviderDependencyResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "providers/provider_integration_manager.py": {
+                        "called": true,
+                        "class": "ProviderIntegrationManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "providers/provider_integration_result.py": {
+                        "called": true,
+                        "class": "ProviderIntegrationResult",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "providers/provider_order_resolver.py": {
+                        "called": true,
+                        "class": "ProviderOrderResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "providers/provider_tree_builder.py": {
+                        "called": true,
+                        "class": "ProviderTreeBuilder",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "providers/provider_tree_generator.py": {
+                        "called": true,
+                        "class": "ProviderTreeGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "providers/router_provider_integrator.py": {
+                        "called": true,
+                        "class": "RouterProviderIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "providers/state_provider_integrator.py": {
+                        "called": true,
+                        "class": "StateProviderIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "registry/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "registry/application_component_registry.py": {
+                        "called": true,
+                        "class": "ApplicationComponentRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "registry/application_dependency_registry.py": {
+                        "called": true,
+                        "class": "ApplicationDependencyRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "registry/entry_point_registry.py": {
+                        "called": true,
+                        "class": "EntryPointRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "registry/provider_registry.py": {
+                        "called": true,
+                        "class": "ProviderRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    }
+                }
+            },
+            "23": {
+                "folder": "23_cross_file_integration",
+                "class": "CrossFileIntegrationManager",
+                "py_files": 65,
+                "loaded": true,
+                "called": true,
+                "method": "integrate_project",
+                "status": "executed",
+                "note": "target_files=23, imports=18, files=63/63",
+                "files_total": 63,
+                "files_called": 63,
+                "submodules_trace": {
+                    "__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "cross_file_context_builder.py": {
+                        "called": true,
+                        "class": "CrossFileContextBuilder",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "cross_file_dependency_resolver.py": {
+                        "called": true,
+                        "class": "CrossFileDependencyResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "cross_file_integration_manager.py": {
+                        "called": true,
+                        "class": "CrossFileIntegrationManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "cross_file_integration_orchestrator.py": {
+                        "called": true,
+                        "class": "CrossFileIntegrationOrchestrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "cross_file_integration_registry.py": {
+                        "called": true,
+                        "class": "CrossFileIntegrationRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "cross_file_integration_result.py": {
+                        "called": true,
+                        "class": "CrossFileIntegrationResult",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "cross_file_integration_validator.py": {
+                        "called": true,
+                        "class": "CrossFileIntegrationValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "cross_file_reference_resolver.py": {
+                        "called": true,
+                        "class": "CrossFileReferenceResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "dependency_graph/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "dependency_graph/dependency_cycle_detector.py": {
+                        "called": true,
+                        "class": "DependencyCycleDetector",
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "dependency_graph/dependency_edge_registry.py": {
+                        "called": true,
+                        "class": "DependencyEdgeRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "dependency_graph/dependency_graph_validator.py": {
+                        "called": true,
+                        "class": "DependencyGraphValidator",
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "dependency_graph/dependency_node_registry.py": {
+                        "called": true,
+                        "class": "DependencyNodeRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "dependency_graph/dependency_order_resolver.py": {
+                        "called": true,
+                        "class": "DependencyOrderResolver",
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "dependency_graph/orphan_file_detector.py": {
+                        "called": true,
+                        "class": "OrphanFileDetector",
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "dependency_graph/target_dependency_graph_analyzer.py": {
+                        "called": true,
+                        "class": "TargetDependencyGraphAnalyzer",
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "dependency_graph/target_dependency_graph_builder.py": {
+                        "called": true,
+                        "class": "TargetDependencyGraphBuilder",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "dependency_graph/unreachable_component_detector.py": {
+                        "called": true,
+                        "class": "UnreachableComponentDetector",
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "file_connections/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "file_connections/component_context_connection_analyzer.py": {
+                        "called": true,
+                        "class": "ComponentContextConnectionAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "file_connections/component_page_connection_analyzer.py": {
+                        "called": true,
+                        "class": "ComponentPageConnectionAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "file_connections/component_service_connection_analyzer.py": {
+                        "called": true,
+                        "class": "ComponentServiceConnectionAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "file_connections/component_style_connection_analyzer.py": {
+                        "called": true,
+                        "class": "ComponentStyleConnectionAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "file_connections/file_connection_analyzer.py": {
+                        "called": true,
+                        "class": "FileConnectionAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "file_connections/file_connection_validator.py": {
+                        "called": true,
+                        "class": "FileConnectionValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "file_connections/file_relationship_resolver.py": {
+                        "called": true,
+                        "class": "FileRelationshipResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "file_connections/page_route_connection_analyzer.py": {
+                        "called": true,
+                        "class": "PageRouteConnectionAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "file_connections/service_api_connection_analyzer.py": {
+                        "called": true,
+                        "class": "ServiceAPIConnectionAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "imports/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "imports/absolute_import_resolver.py": {
+                        "called": true,
+                        "class": "AbsoluteImportResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "imports/barrel_export_resolver.py": {
+                        "called": true,
+                        "class": "BarrelExportResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "imports/circular_import_detector.py": {
+                        "called": true,
+                        "class": "CircularImportDetector",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "imports/default_import_resolver.py": {
+                        "called": true,
+                        "class": "DefaultImportResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "imports/import_integration_manager.py": {
+                        "called": true,
+                        "class": "ImportIntegrationManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "imports/import_path_resolver.py": {
+                        "called": true,
+                        "class": "ImportPathResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "imports/import_rewriter.py": {
+                        "called": true,
+                        "class": "ImportRewriteResult",
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "imports/import_validation.py": {
+                        "called": true,
+                        "class": "ImportValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "imports/missing_import_detector.py": {
+                        "called": true,
+                        "class": "MissingImportDetector",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "imports/named_import_resolver.py": {
+                        "called": true,
+                        "class": "NamedImportResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "imports/namespace_import_resolver.py": {
+                        "called": true,
+                        "class": "NamespaceImportResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "imports/relative_import_resolver.py": {
+                        "called": true,
+                        "class": "RelativeImportResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "imports/source_import_analyzer.py": {
+                        "called": true,
+                        "class": "SourceImportAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "imports/target_import_analyzer.py": {
+                        "called": true,
+                        "class": "TargetImportAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "imports/unused_import_detector.py": {
+                        "called": true,
+                        "class": "UnusedImportDetector",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "references/__init__.py": {
+                        "called": true,
+                        "class": "BaseReferenceResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "references/asset_reference_resolver.py": {
+                        "called": true,
+                        "class": "AssetReferenceResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "references/component_reference_resolver.py": {
+                        "called": true,
+                        "class": "ComponentReferenceResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "references/context_reference_resolver.py": {
+                        "called": true,
+                        "class": "ContextReferenceResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "references/function_reference_resolver.py": {
+                        "called": true,
+                        "class": "FunctionReferenceResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "references/hook_reference_resolver.py": {
+                        "called": true,
+                        "class": "HookReferenceResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "references/page_reference_resolver.py": {
+                        "called": true,
+                        "class": "PageReferenceResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "references/reference_validation.py": {
+                        "called": true,
+                        "class": "ReferenceValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "references/route_reference_resolver.py": {
+                        "called": true,
+                        "class": "RouteReferenceResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "references/service_reference_resolver.py": {
+                        "called": true,
+                        "class": "ServiceReferenceResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "references/stylesheet_reference_resolver.py": {
+                        "called": true,
+                        "class": "StylesheetReferenceResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "references/symbol_reference_resolver.py": {
+                        "called": true,
+                        "class": "SymbolReferenceResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "registry/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "registry/cross_file_reference_registry.py": {
+                        "called": true,
+                        "class": "CrossFileReferenceRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "registry/file_connection_registry.py": {
+                        "called": true,
+                        "class": "FileConnectionRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "registry/import_mapping_registry.py": {
+                        "called": true,
+                        "class": "ImportMappingRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "registry/target_file_registry.py": {
+                        "called": true,
+                        "class": "TargetFileRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "registry/target_symbol_registry.py": {
+                        "called": true,
+                        "class": "TargetSymbolRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    }
+                }
+            },
+            "24": {
+                "folder": "24_target_project_validation",
+                "class": "TargetValidationManager",
+                "py_files": 91,
+                "loaded": true,
+                "called": true,
+                "method": "validate_project",
+                "status": "executed",
+                "note": "status=passed, categories=9/9, files=91/91",
+                "files_total": 91,
+                "files_called": 91,
+                "submodules_trace": {
+                    "__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "api/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "api/api_behavior_validator.py": {
+                        "called": true,
+                        "class": "APIBehaviorValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "api/api_endpoint_validator.py": {
+                        "called": true,
+                        "class": "APIEndpointValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "api/api_error_handling_validator.py": {
+                        "called": true,
+                        "class": "APIErrorHandlingValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "api/api_service_validator.py": {
+                        "called": true,
+                        "class": "APIServiceValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "api/async_state_validator.py": {
+                        "called": true,
+                        "class": "AsyncStateValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "api/http_method_validator.py": {
+                        "called": true,
+                        "class": "HTTPMethodValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "api/request_body_validator.py": {
+                        "called": true,
+                        "class": "RequestBodyValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "api/request_header_validator.py": {
+                        "called": true,
+                        "class": "RequestHeaderValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "api/request_parameter_validator.py": {
+                        "called": true,
+                        "class": "RequestParameterValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "api/response_mapping_validator.py": {
+                        "called": true,
+                        "class": "ResponseMappingValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "build/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "build/build_error_analyzer.py": {
+                        "called": true,
+                        "class": "BuildErrorAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "build/build_execution_validator.py": {
+                        "called": true,
+                        "class": "BuildExecutionValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "build/build_validation_result.py": {
+                        "called": true,
+                        "class": "BuildIssue",
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "build/dependency_install_validator.py": {
+                        "called": true,
+                        "class": "DependencyInstallValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "build/package_json_validator.py": {
+                        "called": true,
+                        "class": "PackageJsonValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "build/typescript_configuration_validator.py": {
+                        "called": true,
+                        "class": "TypeScriptConfigurationValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "build/vite_configuration_validator.py": {
+                        "called": true,
+                        "class": "ViteConfigurationValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "integration/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "integration/application_integration_validator.py": {
+                        "called": true,
+                        "class": "ApplicationIntegrationValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "integration/application_renderability_validator.py": {
+                        "called": true,
+                        "class": "ApplicationRenderabilityValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "integration/context_consumption_validator.py": {
+                        "called": true,
+                        "class": "ContextConsumptionValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "integration/cross_file_dependency_validator.py": {
+                        "called": true,
+                        "class": "CrossFileDependencyValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "integration/import_resolution_validator.py": {
+                        "called": true,
+                        "class": "ImportResolutionValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "integration/missing_connection_validator.py": {
+                        "called": true,
+                        "class": "MissingConnectionValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "integration/page_component_integration_validator.py": {
+                        "called": true,
+                        "class": "PageComponentIntegrationValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "integration/provider_integration_validator.py": {
+                        "called": true,
+                        "class": "ProviderIntegrationValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "integration/service_component_integration_validator.py": {
+                        "called": true,
+                        "class": "ServiceComponentIntegrationValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "recovery/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "recovery/broken_provider_recovery.py": {
+                        "called": true,
+                        "class": "BrokenProviderRecovery",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "recovery/broken_route_recovery.py": {
+                        "called": true,
+                        "class": "BrokenRouteRecovery",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "recovery/build_failure_recovery.py": {
+                        "called": true,
+                        "class": "BuildFailureRecovery",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "recovery/integration_failure_recovery.py": {
+                        "called": true,
+                        "class": "IntegrationFailureRecovery",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "recovery/missing_file_recovery.py": {
+                        "called": true,
+                        "class": "MissingFileRecovery",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "recovery/missing_import_recovery.py": {
+                        "called": true,
+                        "class": "MissingImportRecovery",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "recovery/recovery_validation.py": {
+                        "called": true,
+                        "class": "RecoveryValidation",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "recovery/validation_failure_analyzer.py": {
+                        "called": true,
+                        "class": "ValidationFailureAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "recovery/validation_recovery_manager.py": {
+                        "called": true,
+                        "class": "ValidationRecoveryManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "routing/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "routing/lazy_route_validator.py": {
+                        "called": true,
+                        "class": "LazyRouteValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "routing/navigation_link_validator.py": {
+                        "called": true,
+                        "class": "NavigationLinkValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "routing/nested_route_validator.py": {
+                        "called": true,
+                        "class": "NestedRouteValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "routing/route_component_validator.py": {
+                        "called": true,
+                        "class": "RouteComponentValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "routing/route_configuration_validator.py": {
+                        "called": true,
+                        "class": "RouteConfigurationValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "routing/route_guard_validator.py": {
+                        "called": true,
+                        "class": "RouteGuardValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "routing/route_path_validator.py": {
+                        "called": true,
+                        "class": "RoutePathValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "routing/route_rendering_validator.py": {
+                        "called": true,
+                        "class": "RouteRenderingValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "runtime/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "runtime/api_runtime_validator.py": {
+                        "called": true,
+                        "class": "APIRuntimeValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "runtime/blank_screen_detector.py": {
+                        "called": true,
+                        "class": "BlankScreenDetector",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "runtime/component_render_validator.py": {
+                        "called": true,
+                        "class": "ComponentRenderValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "runtime/console_error_detector.py": {
+                        "called": true,
+                        "class": "ConsoleErrorDetector",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "runtime/react_mount_validator.py": {
+                        "called": true,
+                        "class": "ReactMountValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "runtime/react_runtime_validator.py": {
+                        "called": true,
+                        "class": "ReactRuntimeValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "runtime/route_runtime_validator.py": {
+                        "called": true,
+                        "class": "RouteRuntimeValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "runtime/runtime_exception_detector.py": {
+                        "called": true,
+                        "class": "RuntimeExceptionDetector",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "runtime/runtime_validation_result.py": {
+                        "called": true,
+                        "class": "RuntimeIssue",
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "semantic_validation/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "semantic_validation/api_semantic_validation.py": {
+                        "called": true,
+                        "class": "APISemanticValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "semantic_validation/behavior_preservation_validation.py": {
+                        "called": true,
+                        "class": "BehaviorPreservationValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "semantic_validation/lifecycle_semantic_validation.py": {
+                        "called": true,
+                        "class": "LifecycleSemanticValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "semantic_validation/property_semantic_validation.py": {
+                        "called": true,
+                        "class": "PropertySemanticValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "semantic_validation/symbol_reference_validation.py": {
+                        "called": true,
+                        "class": "SymbolReferenceValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "semantic_validation/template_semantic_validation.py": {
+                        "called": true,
+                        "class": "TemplateSemanticValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "semantic_validation/type_syntax_validation.py": {
+                        "called": true,
+                        "class": "TypeSyntaxValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "structure/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "structure/entry_point_existence_validator.py": {
+                        "called": true,
+                        "class": "EntryPointExistenceValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "structure/output_structure_validator.py": {
+                        "called": true,
+                        "class": "OutputStructureValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "structure/page_directory_validator.py": {
+                        "called": true,
+                        "class": "PageDirectoryValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "structure/project_structure_validator.py": {
+                        "called": true,
+                        "class": "ProjectStructureValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "structure/required_directory_validator.py": {
+                        "called": true,
+                        "class": "RequiredDirectoryValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "structure/required_file_validator.py": {
+                        "called": true,
+                        "class": "RequiredFileValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "target_validation_config.py": {
+                        "called": true,
+                        "class": "TargetValidationConfig",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "target_validation_context.py": {
+                        "called": true,
+                        "class": "TargetValidationContext",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "target_validation_manager.py": {
+                        "called": true,
+                        "class": "TargetValidationManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "target_validation_orchestrator.py": {
+                        "called": true,
+                        "class": "TargetValidationOrchestrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "target_validation_pipeline.py": {
+                        "called": true,
+                        "class": "TargetValidationPipeline",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "target_validation_registry.py": {
+                        "called": true,
+                        "class": "TargetValidationRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "target_validation_result.py": {
+                        "called": true,
+                        "class": "TargetValidationResult",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "templates/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "templates/conditional_rendering_validator.py": {
+                        "called": true,
+                        "class": "ConditionalRenderingValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "templates/event_handler_validator.py": {
+                        "called": true,
+                        "class": "EventHandlerValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "templates/jsx_generation_validator.py": {
+                        "called": true,
+                        "class": "JSXGenerationValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "templates/jsx_syntax_validator.py": {
+                        "called": true,
+                        "class": "JSSXSyntaxValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "templates/list_rendering_validator.py": {
+                        "called": true,
+                        "class": "ListRenderingValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "templates/template_behavior_validator.py": {
+                        "called": true,
+                        "class": "TemplateBehaviorValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "templates/template_binding_validator.py": {
+                        "called": true,
+                        "class": "TemplateBindingValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "templates/template_expression_validator.py": {
+                        "called": true,
+                        "class": "TemplateExpressionValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "templates/two_way_binding_validator.py": {
+                        "called": true,
+                        "class": "TwoWayBindingValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    }
+                },
+                "validation_status": "passed"
+            },
+            "25": {
+                "folder": "25_conversion_quality_assurance",
+                "class": "ConversionQualityManager",
+                "py_files": 26,
+                "loaded": true,
+                "called": true,
+                "method": "analyze_conversion",
+                "status": "executed",
+                "note": "score=69.84, status=completed_with_issues, files=26/26",
+                "files_total": 26,
+                "files_called": 26,
+                "quality_score": 69.84,
+                "quality_status": "completed_with_issues",
+                "submodules_trace": {
+                    "__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "api_equivalence_analyzer.py": {
+                        "called": true,
+                        "class": "APIEquivalenceAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "behavior_equivalence_analyzer.py": {
+                        "called": true,
+                        "class": "BehaviorEquivalenceAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "business_logic_equivalence_analyzer.py": {
+                        "called": true,
+                        "class": "BusinessLogicEquivalenceAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "conversion_completeness_analyzer.py": {
+                        "called": true,
+                        "class": "ConversionCompletenessAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "conversion_quality_manager.py": {
+                        "called": true,
+                        "class": "ConversionQualityManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "conversion_quality_orchestrator.py": {
+                        "called": true,
+                        "class": "ConversionQualityOrchestrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "conversion_quality_result.py": {
+                        "called": true,
+                        "class": "ConversionQualityResult",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "conversion_quality_scorer.py": {
+                        "called": true,
+                        "class": "ConversionQualityScorer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "data_flow_equivalence_analyzer.py": {
+                        "called": true,
+                        "class": "DataFlowEquivalenceAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "feature_preservation_analyzer.py": {
+                        "called": true,
+                        "class": "FeaturePreservationAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "route_equivalence_analyzer.py": {
+                        "called": true,
+                        "class": "RouteEquivalenceAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "semantic_equivalence/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "semantic_equivalence/api_equivalence_analyzer.py": {
+                        "called": true,
+                        "class": "APIEquivalenceAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "semantic_equivalence/async_equivalence_analyzer.py": {
+                        "called": true,
+                        "class": "AsyncEquivalenceAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "semantic_equivalence/cancellation_equivalence_analyzer.py": {
+                        "called": true,
+                        "class": "CancellationEquivalenceAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "semantic_equivalence/expression_equivalence_analyzer.py": {
+                        "called": true,
+                        "class": "ExpressionEquivalenceAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "semantic_equivalence/lifecycle_equivalence_analyzer.py": {
+                        "called": true,
+                        "class": "LifecycleEquivalenceAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "semantic_equivalence/property_equivalence_analyzer.py": {
+                        "called": true,
+                        "class": "PropertyEquivalenceAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "semantic_equivalence/semantic_equivalence_reporter.py": {
+                        "called": true,
+                        "class": "SemanticEquivalenceReporter",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "semantic_equivalence/state_equivalence_analyzer.py": {
+                        "called": true,
+                        "class": "StateEquivalenceAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "semantic_equivalence/template_equivalence_analyzer.py": {
+                        "called": true,
+                        "class": "TemplateEquivalenceAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "semantic_equivalence/type_semantics_analyzer.py": {
+                        "called": true,
+                        "class": "TypeSemanticsAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "source_target_comparison_manager.py": {
+                        "called": true,
+                        "class": "SourceTargetComparisonManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "source_target_feature_comparator.py": {
+                        "called": true,
+                        "class": "SourceTargetFeatureComparator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "ui_equivalence_analyzer.py": {
+                        "called": true,
+                        "class": "UIEquivalenceAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    }
+                }
+            },
+            "26": {
+                "folder": "26_react_routing_integration",
+                "class": "ReactRoutingIntegrationManager",
+                "py_files": 228,
+                "loaded": true,
+                "called": true,
+                "method": "integrate_routing",
+                "status": "executed",
+                "note": "routes=4, route_files=1, subpackages=15/15, files=228/228",
+                "files_total": 228,
+                "files_called": 228,
+                "subpackages_trace": {
+                    "01_source_routing_discovery": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "02_angular_route_analysis": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "03_route_semantic_normalization": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "04_route_component_resolution": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "05_route_ir": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "06_react_route_mapping": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "07_react_route_generation": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "08_navigation_generation": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "09_route_layout_integration": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "10_route_guard_resolver_integration": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "11_route_dependency_integration": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "12_route_registry": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "13_route_validation": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "14_route_recovery": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "15_route_testing": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    }
+                },
+                "submodules_trace": {
+                    "01_source_routing_discovery/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "01_source_routing_discovery/angular_route_config_discoverer.py": {
+                        "called": true,
+                        "class": "AngularRouteConfigDiscoverer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "01_source_routing_discovery/angular_route_file_discoverer.py": {
+                        "called": true,
+                        "class": "AngularRouteFileDiscoverer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "01_source_routing_discovery/angular_router_module_discoverer.py": {
+                        "called": true,
+                        "class": "AngularRouterModuleDiscoverer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "01_source_routing_discovery/lazy_route_discoverer.py": {
+                        "called": true,
+                        "class": "LazyRouteDiscoverer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "01_source_routing_discovery/nested_route_discoverer.py": {
+                        "called": true,
+                        "class": "NestedRouteDiscoverer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "01_source_routing_discovery/route_bootstrap_discoverer.py": {
+                        "called": true,
+                        "class": "RouteBootstrapDiscoverer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "01_source_routing_discovery/route_export_discoverer.py": {
+                        "called": true,
+                        "class": "RouteExportDiscoverer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "01_source_routing_discovery/route_file_registry.py": {
+                        "called": true,
+                        "class": "RouteFileRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "01_source_routing_discovery/route_import_discoverer.py": {
+                        "called": true,
+                        "class": "RouteImportDiscoverer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "01_source_routing_discovery/source_routing_discovery_manager.py": {
+                        "called": true,
+                        "class": "SourceRoutingDiscoveryManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "01_source_routing_discovery/source_routing_discovery_result.py": {
+                        "called": true,
+                        "class": "SourceRoutingDiscoveryResult",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "01_source_routing_discovery/standalone_route_discoverer.py": {
+                        "called": true,
+                        "class": "StandaloneRouteDiscoverer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "02_angular_route_analysis/angular_route_analysis_manager.py": {
+                        "called": true,
+                        "class": "AngularRouteAnalysisManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/angular_route_analysis_result.py": {
+                        "called": true,
+                        "class": "AngularRouteAnalysisResult",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/angular_route_definition_analyzer.py": {
+                        "called": true,
+                        "class": "AngularRouteDefinitionAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/route_children_analyzer.py": {
+                        "called": true,
+                        "class": "RouteChildrenAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/route_component_analyzer.py": {
+                        "called": true,
+                        "class": "RouteComponentAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/route_data_analyzer.py": {
+                        "called": true,
+                        "class": "RouteDataAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/route_guard_analyzer.py": {
+                        "called": true,
+                        "class": "RouteGuardAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/route_lazy_loading_analyzer.py": {
+                        "called": true,
+                        "class": "RouteLazyLoadingAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/route_match_strategy_analyzer.py": {
+                        "called": true,
+                        "class": "RouteMatchStrategyAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/route_metadata_analyzer.py": {
+                        "called": true,
+                        "class": "RouteMetadataAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/route_order_analyzer.py": {
+                        "called": true,
+                        "class": "RouteOrderAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/route_outlet_analyzer.py": {
+                        "called": true,
+                        "class": "RouteOutletAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/route_parameter_analyzer.py": {
+                        "called": true,
+                        "class": "RouteParameterAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/route_path_analyzer.py": {
+                        "called": true,
+                        "class": "RoutePathAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/route_preloading_analyzer.py": {
+                        "called": true,
+                        "class": "RoutePreloadingAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/route_query_parameter_analyzer.py": {
+                        "called": true,
+                        "class": "RouteQueryParameterAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/route_redirect_analyzer.py": {
+                        "called": true,
+                        "class": "RouteRedirectAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/route_resolver_analyzer.py": {
+                        "called": true,
+                        "class": "RouteResolverAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "02_angular_route_analysis/route_wildcard_analyzer.py": {
+                        "called": true,
+                        "class": "RouteWildcardAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "03_route_semantic_normalization/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "03_route_semantic_normalization/normalized_route_result.py": {
+                        "called": true,
+                        "class": "NormalizedRouteResult",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "03_route_semantic_normalization/route_component_normalizer.py": {
+                        "called": true,
+                        "class": "RouteComponentNormalizer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "03_route_semantic_normalization/route_guard_normalizer.py": {
+                        "called": true,
+                        "class": "RouteGuardNormalizer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "03_route_semantic_normalization/route_hierarchy_normalizer.py": {
+                        "called": true,
+                        "class": "RouteHierarchyNormalizer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "03_route_semantic_normalization/route_lazy_loading_normalizer.py": {
+                        "called": true,
+                        "class": "RouteLazyLoadingNormalizer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "03_route_semantic_normalization/route_metadata_normalizer.py": {
+                        "called": true,
+                        "class": "RouteMetadataNormalizer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "03_route_semantic_normalization/route_normalization_manager.py": {
+                        "called": true,
+                        "class": "RouteNormalizationManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "03_route_semantic_normalization/route_order_normalizer.py": {
+                        "called": true,
+                        "class": "RouteOrderNormalizer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "03_route_semantic_normalization/route_parameter_normalizer.py": {
+                        "called": true,
+                        "class": "RouteParameterNormalizer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "03_route_semantic_normalization/route_path_normalizer.py": {
+                        "called": true,
+                        "class": "RoutePathNormalizer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "03_route_semantic_normalization/route_redirect_normalizer.py": {
+                        "called": true,
+                        "class": "RouteRedirectNormalizer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "03_route_semantic_normalization/route_resolver_normalizer.py": {
+                        "called": true,
+                        "class": "RouteResolverNormalizer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "04_route_component_resolution/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "04_route_component_resolution/component_export_resolver.py": {
+                        "called": true,
+                        "class": "ComponentExportResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "04_route_component_resolution/component_file_path_resolver.py": {
+                        "called": true,
+                        "class": "ComponentFilePathResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "04_route_component_resolution/component_import_resolver.py": {
+                        "called": true,
+                        "class": "ComponentImportResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "04_route_component_resolution/component_symbol_resolver.py": {
+                        "called": true,
+                        "class": "ComponentSymbolResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "04_route_component_resolution/layout_component_classifier.py": {
+                        "called": true,
+                        "class": "LayoutComponentClassifier",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "04_route_component_resolution/lazy_component_resolver.py": {
+                        "called": true,
+                        "class": "LazyComponentResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "04_route_component_resolution/module_component_resolver.py": {
+                        "called": true,
+                        "class": "ModuleComponentResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "04_route_component_resolution/page_component_classifier.py": {
+                        "called": true,
+                        "class": "PageComponentClassifier",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "04_route_component_resolution/route_component_resolution_manager.py": {
+                        "called": true,
+                        "class": "RouteComponentResolutionManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "04_route_component_resolution/route_component_resolution_result.py": {
+                        "called": true,
+                        "class": "RouteComponentResolutionResult",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "04_route_component_resolution/route_component_resolver.py": {
+                        "called": true,
+                        "class": "RouteComponentResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "04_route_component_resolution/shared_component_classifier.py": {
+                        "called": true,
+                        "class": "SharedComponentClassifier",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "04_route_component_resolution/standalone_component_resolver.py": {
+                        "called": true,
+                        "class": "StandaloneComponentResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "04_route_component_resolution/unresolved_component_detector.py": {
+                        "called": true,
+                        "class": "UnresolvedComponentDetector",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "05_route_ir/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "05_route_ir/models/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "05_route_ir/models/route_component_ir.py": {
+                        "called": true,
+                        "class": "RouteComponentIR",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "05_route_ir/models/route_dependency_ir.py": {
+                        "called": true,
+                        "class": "RouteDependencyIR",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "05_route_ir/models/route_guard_ir.py": {
+                        "called": true,
+                        "class": "RouteGuardIR",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "05_route_ir/models/route_ir.py": {
+                        "called": true,
+                        "class": "RouteIR",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "05_route_ir/models/route_layout_ir.py": {
+                        "called": true,
+                        "class": "RouteLayoutIR",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "05_route_ir/models/route_metadata_ir.py": {
+                        "called": true,
+                        "class": "RouteMetadataIR",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "05_route_ir/models/route_outlet_ir.py": {
+                        "called": true,
+                        "class": "RouteOutletIR",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "05_route_ir/models/route_parameter_ir.py": {
+                        "called": true,
+                        "class": "RouteParameterIR",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "05_route_ir/models/route_redirect_ir.py": {
+                        "called": true,
+                        "class": "RouteRedirectIR",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "05_route_ir/models/route_resolver_ir.py": {
+                        "called": true,
+                        "class": "RouteResolverIR",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "05_route_ir/models/route_tree_ir.py": {
+                        "called": true,
+                        "class": "RouteTreeIR",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "05_route_ir/route_ir_builder.py": {
+                        "called": true,
+                        "class": "RouteIRBuilder",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "05_route_ir/route_ir_deserializer.py": {
+                        "called": true,
+                        "class": "RouteIRDeserializer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "05_route_ir/route_ir_manager.py": {
+                        "called": true,
+                        "class": "RouteIRManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "05_route_ir/route_ir_registry.py": {
+                        "called": true,
+                        "class": "RouteIRRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "05_route_ir/route_ir_serializer.py": {
+                        "called": true,
+                        "class": "RouteIRSerializer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "05_route_ir/route_ir_validator.py": {
+                        "called": true,
+                        "class": "RouteIRValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "06_react_route_mapping/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "06_react_route_mapping/angular_react_route_mapper.py": {
+                        "called": true,
+                        "class": "AngularReactRouteMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "06_react_route_mapping/react_route_mapping_manager.py": {
+                        "called": true,
+                        "class": "ReactRouteMappingManager",
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "06_react_route_mapping/react_route_mapping_result.py": {
+                        "called": true,
+                        "class": "ReactRouteMappingResult",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "06_react_route_mapping/route_component_mapper.py": {
+                        "called": true,
+                        "class": "RouteComponentMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "06_react_route_mapping/route_error_element_mapper.py": {
+                        "called": true,
+                        "class": "RouteErrorElementMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "06_react_route_mapping/route_guard_mapper.py": {
+                        "called": true,
+                        "class": "RouteGuardMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "06_react_route_mapping/route_hierarchy_mapper.py": {
+                        "called": true,
+                        "class": "RouteHierarchyMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "06_react_route_mapping/route_lazy_loading_mapper.py": {
+                        "called": true,
+                        "class": "RouteLazyLoadingMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "06_react_route_mapping/route_metadata_mapper.py": {
+                        "called": true,
+                        "class": "RouteMetadataMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "06_react_route_mapping/route_order_mapper.py": {
+                        "called": true,
+                        "class": "RouteOrderMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "06_react_route_mapping/route_outlet_mapper.py": {
+                        "called": true,
+                        "class": "RouteOutletMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "06_react_route_mapping/route_parameter_mapper.py": {
+                        "called": true,
+                        "class": "RouteParameterMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "06_react_route_mapping/route_path_mapper.py": {
+                        "called": true,
+                        "class": "RoutePathMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "06_react_route_mapping/route_query_parameter_mapper.py": {
+                        "called": true,
+                        "class": "RouteQueryParameterMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "06_react_route_mapping/route_redirect_mapper.py": {
+                        "called": true,
+                        "class": "RouteRedirectMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "06_react_route_mapping/route_resolver_mapper.py": {
+                        "called": true,
+                        "class": "RouteResolverMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "06_react_route_mapping/route_wildcard_mapper.py": {
+                        "called": true,
+                        "class": "RouteWildcardMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "07_react_route_generation/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "07_react_route_generation/react_dynamic_route_generator.py": {
+                        "called": true,
+                        "class": "ReactDynamicRouteGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "07_react_route_generation/react_error_page_generator.py": {
+                        "called": true,
+                        "class": "ReactErrorPageGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "07_react_route_generation/react_index_route_generator.py": {
+                        "called": true,
+                        "class": "ReactIndexRouteGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "07_react_route_generation/react_lazy_route_generator.py": {
+                        "called": true,
+                        "class": "ReactLazyRouteGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "07_react_route_generation/react_nested_route_generator.py": {
+                        "called": true,
+                        "class": "ReactNestedRouteGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "07_react_route_generation/react_not_found_page_generator.py": {
+                        "called": true,
+                        "class": "ReactNotFoundPageGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "07_react_route_generation/react_redirect_generator.py": {
+                        "called": true,
+                        "class": "ReactRedirectGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "07_react_route_generation/react_route_config_generator.py": {
+                        "called": true,
+                        "class": "ReactRouteConfigGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "07_react_route_generation/react_route_constants_generator.py": {
+                        "called": true,
+                        "class": "ReactRouteConstantsGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "07_react_route_generation/react_route_element_generator.py": {
+                        "called": true,
+                        "class": "ReactRouteElementGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "07_react_route_generation/react_route_generation_manager.py": {
+                        "called": true,
+                        "class": "ReactRouteGenerationManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "07_react_route_generation/react_route_generation_result.py": {
+                        "called": true,
+                        "class": "ReactRouteGenerationResult",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "07_react_route_generation/react_route_object_generator.py": {
+                        "called": true,
+                        "class": "ReactRouteObjectGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "07_react_route_generation/react_router_dom_generator.py": {
+                        "called": true,
+                        "class": "ReactRouterDOMGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "07_react_route_generation/react_router_import_generator.py": {
+                        "called": true,
+                        "class": "ReactRouteImportGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "07_react_route_generation/react_router_provider_generator.py": {
+                        "called": true,
+                        "class": "ReactRouterProviderGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "08_navigation_generation/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "08_navigation_generation/active_route_generator.py": {
+                        "called": true,
+                        "class": "ActiveRouteGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "08_navigation_generation/navigation_generation_manager.py": {
+                        "called": true,
+                        "class": "NavigationGenerationManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "08_navigation_generation/navigation_generation_result.py": {
+                        "called": true,
+                        "class": "NavigationGenerationResult",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "08_navigation_generation/navigation_parameter_mapper.py": {
+                        "called": true,
+                        "class": "NavigationParameterMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "08_navigation_generation/navigation_state_mapper.py": {
+                        "called": true,
+                        "class": "NavigationStateMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "08_navigation_generation/programmatic_navigation_mapper.py": {
+                        "called": true,
+                        "class": "ProgrammaticNavigationMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "08_navigation_generation/react_navigate_generator.py": {
+                        "called": true,
+                        "class": "ReactNavigateGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "08_navigation_generation/react_navlink_generator.py": {
+                        "called": true,
+                        "class": "ReactNavLinkGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "08_navigation_generation/relative_navigation_mapper.py": {
+                        "called": true,
+                        "class": "RelativeNavigationMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "08_navigation_generation/router_link_active_mapper.py": {
+                        "called": true,
+                        "class": "RouterLinkActiveMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "08_navigation_generation/router_link_analyzer.py": {
+                        "called": true,
+                        "class": "RouterLinkAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "08_navigation_generation/router_link_mapper.py": {
+                        "called": true,
+                        "class": "RouterLinkMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "08_navigation_generation/router_link_options_mapper.py": {
+                        "called": true,
+                        "class": "RouterLinkOptionsMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "09_route_layout_integration/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "09_route_layout_integration/angular_router_outlet_analyzer.py": {
+                        "called": true,
+                        "class": "AngularRouterOutletAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "09_route_layout_integration/layout_import_integrator.py": {
+                        "called": true,
+                        "class": "LayoutImportIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "09_route_layout_integration/navigation_layout_integrator.py": {
+                        "called": true,
+                        "class": "NavigationLayoutIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "09_route_layout_integration/nested_outlet_integrator.py": {
+                        "called": true,
+                        "class": "NestedOutletIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "09_route_layout_integration/page_layout_composer.py": {
+                        "called": true,
+                        "class": "PageLayoutComposer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "09_route_layout_integration/parent_child_layout_analyzer.py": {
+                        "called": true,
+                        "class": "ParentChildLayoutAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "09_route_layout_integration/react_outlet_generator.py": {
+                        "called": true,
+                        "class": "ReactOutletGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "09_route_layout_integration/react_outlet_mapper.py": {
+                        "called": true,
+                        "class": "ReactOutletMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "09_route_layout_integration/root_layout_analyzer.py": {
+                        "called": true,
+                        "class": "RootLayoutAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "09_route_layout_integration/route_layout_integration_manager.py": {
+                        "called": true,
+                        "class": "RouteLayoutIntegrationManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "09_route_layout_integration/route_layout_result.py": {
+                        "called": true,
+                        "class": "RouteLayoutResult",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "09_route_layout_integration/shared_layout_analyzer.py": {
+                        "called": true,
+                        "class": "SharedLayoutAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "10_route_guard_resolver_integration/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "10_route_guard_resolver_integration/authentication_guard_generator.py": {
+                        "called": true,
+                        "class": "AuthenticationGuardGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "10_route_guard_resolver_integration/authorization_guard_generator.py": {
+                        "called": true,
+                        "class": "AuthorizationGuardGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "10_route_guard_resolver_integration/can_activate_child_mapper.py": {
+                        "called": true,
+                        "class": "CanActivateChildMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "10_route_guard_resolver_integration/can_activate_mapper.py": {
+                        "called": true,
+                        "class": "CanActivateMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "10_route_guard_resolver_integration/can_deactivate_mapper.py": {
+                        "called": true,
+                        "class": "CanDeactivateMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "10_route_guard_resolver_integration/can_match_mapper.py": {
+                        "called": true,
+                        "class": "CanMatchMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "10_route_guard_resolver_integration/functional_guard_mapper.py": {
+                        "called": true,
+                        "class": "FunctionalGuardMapper",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "10_route_guard_resolver_integration/guard_resolver_result.py": {
+                        "called": true,
+                        "class": "GuardResolverResult",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "10_route_guard_resolver_integration/route_action_generator.py": {
+                        "called": true,
+                        "class": "RouteActionGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "10_route_guard_resolver_integration/route_error_boundary_generator.py": {
+                        "called": true,
+                        "class": "RouteErrorBoundaryGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "10_route_guard_resolver_integration/route_guard_integration_manager.py": {
+                        "called": true,
+                        "class": "RouteGuardIntegrationManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "10_route_guard_resolver_integration/route_loader_generator.py": {
+                        "called": true,
+                        "class": "RouteLoaderGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "11_route_dependency_integration/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "11_route_dependency_integration/route_asset_integrator.py": {
+                        "called": true,
+                        "class": "RouteAssetIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "11_route_dependency_integration/route_component_import_integrator.py": {
+                        "called": true,
+                        "class": "RouteComponentImportIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "11_route_dependency_integration/route_context_import_integrator.py": {
+                        "called": true,
+                        "class": "RouteContextImportIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "11_route_dependency_integration/route_dependency_integration_manager.py": {
+                        "called": true,
+                        "class": "RouteDependencyIntegrationManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "11_route_dependency_integration/route_dependency_resolver.py": {
+                        "called": true,
+                        "class": "RouteDependencyResolver",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "11_route_dependency_integration/route_dependency_result.py": {
+                        "called": true,
+                        "class": "RouteDependencyResult",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "11_route_dependency_integration/route_hook_import_integrator.py": {
+                        "called": true,
+                        "class": "RouteHookImportIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "11_route_dependency_integration/route_layout_import_integrator.py": {
+                        "called": true,
+                        "class": "RouteLayoutImportIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "11_route_dependency_integration/route_provider_integrator.py": {
+                        "called": true,
+                        "class": "RouteProviderIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "11_route_dependency_integration/route_service_import_integrator.py": {
+                        "called": true,
+                        "class": "RouteServiceImportIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "11_route_dependency_integration/route_style_integrator.py": {
+                        "called": true,
+                        "class": "RouteStyleIntegrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "12_route_registry/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "12_route_registry/angular_route_registry.py": {
+                        "called": true,
+                        "class": "AngularRouteRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "12_route_registry/react_route_registry.py": {
+                        "called": true,
+                        "class": "ReactRouteRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "12_route_registry/route_component_registry.py": {
+                        "called": true,
+                        "class": "RouteComponentRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "12_route_registry/route_guard_registry.py": {
+                        "called": true,
+                        "class": "RouteGuardRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "12_route_registry/route_import_registry.py": {
+                        "called": true,
+                        "class": "RouteImportRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "12_route_registry/route_layout_registry.py": {
+                        "called": true,
+                        "class": "RouteLayoutRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "12_route_registry/route_path_registry.py": {
+                        "called": true,
+                        "class": "RoutePathRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "12_route_registry/route_relationship_registry.py": {
+                        "called": true,
+                        "class": "RouteRelationshipRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "12_route_registry/route_resolver_registry.py": {
+                        "called": true,
+                        "class": "RouteResolverRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "13_route_validation/broken_route_import_validator.py": {
+                        "called": true,
+                        "class": "BrokenRouteImportValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/duplicate_route_validator.py": {
+                        "called": true,
+                        "class": "DuplicateRouteValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/missing_route_component_validator.py": {
+                        "called": true,
+                        "class": "MissingRouteComponentValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/route_component_existence_validator.py": {
+                        "called": true,
+                        "class": "RouteComponentExistenceValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/route_component_import_validator.py": {
+                        "called": true,
+                        "class": "RouteComponentImportValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/route_count_validator.py": {
+                        "called": true,
+                        "class": "RouteCountValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/route_coverage_validator.py": {
+                        "called": true,
+                        "class": "RouteCoverageValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/route_guard_validator.py": {
+                        "called": true,
+                        "class": "RouteGuardValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/route_hierarchy_validator.py": {
+                        "called": true,
+                        "class": "RouteHierarchyValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/route_lazy_loading_validator.py": {
+                        "called": true,
+                        "class": "RouteLazyLoadingValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/route_link_target_validator.py": {
+                        "called": true,
+                        "class": "RouteLinkTargetValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/route_navigation_validator.py": {
+                        "called": true,
+                        "class": "RouteNavigationValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/route_outlet_validator.py": {
+                        "called": true,
+                        "class": "RouteOutletValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/route_parameter_validator.py": {
+                        "called": true,
+                        "class": "RouteParameterValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/route_path_validator.py": {
+                        "called": true,
+                        "class": "RoutePathValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/route_redirect_validator.py": {
+                        "called": true,
+                        "class": "RouteRedirectValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/route_resolver_validator.py": {
+                        "called": true,
+                        "class": "RouteResolverValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/route_validation_manager.py": {
+                        "called": true,
+                        "class": "RouteValidationManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "13_route_validation/route_validation_result.py": {
+                        "called": true,
+                        "class": "RouteValidationIssue",
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "13_route_validation/unreachable_route_validator.py": {
+                        "called": true,
+                        "class": "UnreachableRouteValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "14_route_recovery/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "14_route_recovery/broken_import_recovery.py": {
+                        "called": true,
+                        "class": "BrokenImportRecovery",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "14_route_recovery/broken_navigation_recovery.py": {
+                        "called": true,
+                        "class": "BrokenNavigationRecovery",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "14_route_recovery/missing_component_recovery.py": {
+                        "called": true,
+                        "class": "MissingComponentRecovery",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "14_route_recovery/missing_outlet_recovery.py": {
+                        "called": true,
+                        "class": "MissingOutletRecovery",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "14_route_recovery/missing_provider_recovery.py": {
+                        "called": true,
+                        "class": "MissingProviderRecovery",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "14_route_recovery/missing_route_recovery.py": {
+                        "called": true,
+                        "class": "MissingRouteRecovery",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "14_route_recovery/route_configuration_recovery.py": {
+                        "called": true,
+                        "class": "RouteConfigurationRecovery",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "14_route_recovery/route_recovery_manager.py": {
+                        "called": true,
+                        "class": "RouteRecoveryManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "14_route_recovery/route_recovery_result.py": {
+                        "called": true,
+                        "class": "RouteRecoveryIssue",
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "14_route_recovery/unresolved_route_recovery.py": {
+                        "called": true,
+                        "class": "UnresolvedRouteRecovery",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "15_route_testing/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "15_route_testing/nested_route_test_generator.py": {
+                        "called": true,
+                        "class": "NestedRouteTestGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "15_route_testing/route_behavior_comparator.py": {
+                        "called": true,
+                        "class": "RouteBehaviorComparator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "15_route_testing/route_component_test_generator.py": {
+                        "called": true,
+                        "class": "RouteComponentTestGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "15_route_testing/route_guard_test_generator.py": {
+                        "called": true,
+                        "class": "RouteGuardTestGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "15_route_testing/route_integration_test_generator.py": {
+                        "called": true,
+                        "class": "RouteIntegrationTestGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "15_route_testing/route_navigation_test_generator.py": {
+                        "called": true,
+                        "class": "RouteNavigationTestGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "15_route_testing/route_not_found_test_generator.py": {
+                        "called": true,
+                        "class": "RouteNotFoundTestGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "15_route_testing/route_redirect_test_generator.py": {
+                        "called": true,
+                        "class": "RouteRedirectTestGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "15_route_testing/route_render_test_generator.py": {
+                        "called": true,
+                        "class": "RouteRenderTestGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "15_route_testing/route_test_case_generator.py": {
+                        "called": true,
+                        "class": "RouteTestCaseGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "15_route_testing/route_testing_manager.py": {
+                        "called": true,
+                        "class": "RouteTestingManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "15_route_testing/route_testing_result.py": {
+                        "called": true,
+                        "class": "RouteTestIssue",
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "react_routing_integration_config.py": {
+                        "called": true,
+                        "class": "ReactRoutingIntegrationConfig",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "react_routing_integration_constants.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "react_routing_integration_manager.py": {
+                        "called": true,
+                        "class": "ReactRoutingIntegrationManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "react_routing_integration_orchestrator.py": {
+                        "called": true,
+                        "class": "ReactRoutingIntegrationOrchestrator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "react_routing_integration_result.py": {
+                        "called": true,
+                        "class": "ReactRoutingIntegrationResult",
+                        "status": "executed",
+                        "note": "instantiated"
+                    }
+                },
+                "discovered_route_files": [
+                    "src/app/app.routes.ts"
+                ],
+                "discovered_routes_count": 4
+            },
+            "27": {
+                "folder": "typescript_semantic_conversion",
+                "class": "TypeScriptConversionManager",
+                "py_files": 22,
+                "loaded": true,
+                "called": true,
+                "method": "erase_typescript_syntax",
+                "status": "executed",
+                "note": "scanned_jsx=13, sanitized=0, files=22/35 (13 empty)",
+                "files_total": 35,
+                "files_called": 22,
+                "files_empty": 13,
+                "submodules_trace": {
+                    "__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "transformation/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "transformation/enum_transformer.py": {
+                        "called": true,
+                        "class": "EnumTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "transformation/generic_type_transformer.py": {
+                        "called": true,
+                        "class": "GenericTypeTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "transformation/interface_erasure_transformer.py": {
+                        "called": true,
+                        "class": "InterfaceErasureTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "transformation/javascript_syntax_generator.py": {
+                        "called": true,
+                        "class": "JavaScriptSyntaxGenerator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "transformation/non_null_assertion_transformer.py": {
+                        "called": true,
+                        "class": "NonNullAssertionTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "transformation/satisfies_transformer.py": {
+                        "called": true,
+                        "class": "SatisfiesTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "transformation/type_alias_erasure_transformer.py": {
+                        "called": true,
+                        "class": "TypeAliasErasureTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "transformation/type_annotation_transformer.py": {
+                        "called": true,
+                        "class": "TypeAnnotationTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "transformation/type_assertion_transformer.py": {
+                        "called": true,
+                        "class": "TypeAssertionTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "transformation/type_erasure_manager.py": {
+                        "called": true,
+                        "class": "TypeErasureManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "transformation/type_import_transformer.py": {
+                        "called": true,
+                        "class": "TypeImportTransformer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "type_analysis/__init__.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "type_analysis/as_const_analyzer.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "type_analysis/enum_analyzer.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "type_analysis/generic_type_analyzer.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "type_analysis/interface_analyzer.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "type_analysis/intersection_type_analyzer.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "type_analysis/non_null_assertion_analyzer.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "type_analysis/satisfies_expression_analyzer.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "type_analysis/type_alias_analyzer.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "type_analysis/type_annotation_analyzer.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "type_analysis/type_assertion_analyzer.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "type_analysis/type_only_import_analyzer.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "type_analysis/union_type_analyzer.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "typescript_conversion_manager.py": {
+                        "called": true,
+                        "class": "TypeScriptConversionManager",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "typescript_feature_registry.py": {
+                        "called": true,
+                        "class": "TypeScriptFeatureRegistry",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "typescript_semantic_analyzer.py": {
+                        "called": true,
+                        "class": "TypeScriptSemanticAnalyzer",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "typescript_syntax_classifier.py": {
+                        "called": true,
+                        "class": "TypeScriptSyntaxClassifier",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "validation/__init__.py": {
+                        "called": true,
+                        "class": null,
+                        "status": "executed",
+                        "note": "imported"
+                    },
+                    "validation/javascript_ast_validator.py": {
+                        "called": true,
+                        "class": "JavaScriptASTValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "validation/output_extension_validator.py": {
+                        "called": true,
+                        "class": "OutputExtensionValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "validation/type_erasure_validator.py": {
+                        "called": true,
+                        "class": "TypeErasureValidator",
+                        "status": "executed",
+                        "note": "instantiated"
+                    },
+                    "validation/typescript_syntax_leak_detector.py": {
+                        "called": true,
+                        "class": "TypeScriptSyntaxLeakDetector",
+                        "status": "executed",
+                        "note": "instantiated"
+                    }
+                }
+            },
+            "feature_conversion": {
+                "folder": "feature_conversion",
+                "class": "FeatureConversionManager",
+                "py_files": 696,
+                "loaded": true,
+                "called": true,
+                "method": "convert_project",
+                "status": "executed",
+                "note": "detected=19, completed=9, skipped=9, root=7/7, subpackages=17/17, services_subpackages=22/22",
+                "root_modules_trace": {
+                    "feature_registry.py": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "feature_support_registry.py": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "feature_mapping_registry.py": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "feature_dependency_resolver.py": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "feature_detection_manager.py": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "feature_conversion_manager.py": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "feature_conversion_orchestrator.py": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    }
+                },
+                "subpackages_trace": {
+                    "analysis": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "animations": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "components": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "conversion": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "decorators": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "directives": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "forms": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "modules": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "pipes": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "routing": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "rxjs": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "semantic_ir": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "services": {
+                        "called": true,
+                        "status": "executed",
+                        "note": "services_subpackages=22/22"
+                    },
+                    "signals": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "templates": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "utilities": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "validation": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    }
+                },
+                "services_subpackages_trace": {
+                    "api": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "authentication": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "business_logic": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "circular_dependencies": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "communication": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "dependency_injection": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "detection": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "effects": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "error_handling": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "generation": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "lifecycle": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "mapping": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "methods": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "persistence": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "properties": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "registry": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "rxjs_integration": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "service_scope": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "services_analysis": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "state_management": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "transformation": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "validation": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    }
+                },
+                "detected_features": [
+                    "business_logic",
+                    "financial_calculations",
+                    "components",
+                    "host_bindings",
+                    "inputs",
+                    "outputs",
+                    "dependency_injection",
+                    "providers",
+                    "error_handling",
+                    "routing",
+                    "rxjs_operators",
+                    "services",
+                    "computed",
+                    "effects",
+                    "signals",
+                    "styles",
+                    "control_flow",
+                    "templates",
+                    "utilities"
+                ],
+                "completed_features": [
+                    "components",
+                    "dependency_injection",
+                    "error_handling",
+                    "routing",
+                    "services",
+                    "computed",
+                    "signals",
+                    "templates",
+                    "utilities"
+                ],
+                "skipped_features": [
+                    "business_logic",
+                    "financial_calculations",
+                    "inputs",
+                    "outputs",
+                    "providers",
+                    "rxjs_operators",
+                    "effects",
+                    "styles",
+                    "control_flow"
+                ],
+                "failed_features": [],
+                "registered_converters": 24
+            }
+        }
+    }
+}

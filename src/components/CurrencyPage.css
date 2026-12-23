@@ -1,0 +1,17 @@
+.card {
+        display: inline-block;
+        padding: 16px 24px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+      }
+      .rate {
+        font-size: 1.6em;
+        margin: 8px 0;
+      }
+      .muted {
+        color: #777;
+        font-size: 0.9em;
+      }
+      .error {
+        color: #c62828;
+      }

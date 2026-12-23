@@ -1,0 +1,202 @@
+{
+    "manifest_version": "1.0",
+    "project_name": "my-minimal-app",
+    "source_framework": "Angular",
+    "target_framework": "React",
+    "conversion_status": "completed",
+    "generated_at": "2026-12-23T08:57:47.991200+00:00",
+    "summary": {
+        "total_files": 23,
+        "total_warnings": 0,
+        "total_errors": 0
+    },
+    "generated_files": [
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\App.jsx",
+            "relative_path": "src/App.jsx",
+            "file_type": "jsx",
+            "size": 822,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\main.jsx",
+            "relative_path": "src/main.jsx",
+            "file_type": "jsx",
+            "size": 605,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\index.html",
+            "relative_path": "index.html",
+            "file_type": "html",
+            "size": 361,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\package.json",
+            "relative_path": "package.json",
+            "file_type": "json",
+            "size": 385,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\vite.config.js",
+            "relative_path": "vite.config.js",
+            "file_type": "js",
+            "size": 206,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\App.jsx.map",
+            "relative_path": "src/App.jsx.map",
+            "file_type": "map",
+            "size": 178,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\context\\CalculatorServiceContext.jsx",
+            "relative_path": "src/context/CalculatorServiceContext.jsx",
+            "file_type": "jsx",
+            "size": 2215,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\context\\CurrencyServiceContext.jsx",
+            "relative_path": "src/context/CurrencyServiceContext.jsx",
+            "file_type": "jsx",
+            "size": 1881,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\routes\\AppRoutes.jsx",
+            "relative_path": "src/routes/AppRoutes.jsx",
+            "file_type": "jsx",
+            "size": 573,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\components\\Addition.jsx",
+            "relative_path": "src/components/Addition.jsx",
+            "file_type": "jsx",
+            "size": 317,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\App.css",
+            "relative_path": "src/App.css",
+            "file_type": "css",
+            "size": 361,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\components\\Counter.css",
+            "relative_path": "src/components/Counter.css",
+            "file_type": "css",
+            "size": 462,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\components\\Counter.jsx",
+            "relative_path": "src/components/Counter.jsx",
+            "file_type": "jsx",
+            "size": 651,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\components\\History.css",
+            "relative_path": "src/components/History.css",
+            "file_type": "css",
+            "size": 684,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\components\\History.jsx",
+            "relative_path": "src/components/History.jsx",
+            "file_type": "jsx",
+            "size": 1147,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\components\\CalculatorPage.jsx",
+            "relative_path": "src/components/CalculatorPage.jsx",
+            "file_type": "jsx",
+            "size": 784,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\components\\CurrencyPage.css",
+            "relative_path": "src/components/CurrencyPage.css",
+            "file_type": "css",
+            "size": 323,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\components\\CurrencyPage.jsx",
+            "relative_path": "src/components/CurrencyPage.jsx",
+            "file_type": "jsx",
+            "size": 992,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\components\\HistoryPage.jsx",
+            "relative_path": "src/components/HistoryPage.jsx",
+            "file_type": "jsx",
+            "size": 536,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\components\\Squarer.jsx",
+            "relative_path": "src/components/Squarer.jsx",
+            "file_type": "jsx",
+            "size": 298,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\components\\Stats.css",
+            "relative_path": "src/components/Stats.css",
+            "file_type": "css",
+            "size": 828,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\components\\Stats.jsx",
+            "relative_path": "src/components/Stats.jsx",
+            "file_type": "jsx",
+            "size": 1316,
+            "status": "created",
+            "metadata": {}
+        },
+        {
+            "path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\a3a8e601\\_ast_stage\\frontend_out\\src\\utils\\pipeHelpers.js",
+            "relative_path": "src/utils/pipeHelpers.js",
+            "file_type": "js",
+            "size": 2381,
+            "status": "created",
+            "metadata": {}
+        }
+    ],
+    "warnings": [],
+    "errors": [],
+    "metadata": {}
+}

@@ -1,0 +1,30 @@
+/* *{
+    display: flex;
+    justify-content: center;
+} */
+.counter-box {
+  background-color: #dbeafe;
+  margin-top: 20px;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  display: inline-block;
+  text-align: center;
+  margin-left:30%;
+  color:black;
+}
+h1{
+     margin-left: 30%;
+}
+.counter-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+button {
+  padding: 6px 14px;
+  font-size: 16px;
+  cursor: pointer;
+}

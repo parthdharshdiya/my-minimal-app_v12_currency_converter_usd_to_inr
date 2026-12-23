@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "file": "src/App.jsx",
+  "sources": [
+    "angular-source.ts"
+  ],
+  "names": [],
+  "mappings": "",
+  "x_conversion_metadata": {
+    "line_mapping": {}
+  }
+}
